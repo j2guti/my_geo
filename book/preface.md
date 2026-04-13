@@ -11,7 +11,7 @@ kernelspec:
 title: Preface
 abstract: ""
 authors:
-  - name: Author Name
+  - name: JJGM
 exports:
   - format: typst
     template: lapreprint-typst
